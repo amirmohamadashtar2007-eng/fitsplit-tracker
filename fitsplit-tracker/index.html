@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitSplit Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      
+      <header>
+        <h1 class="app-title">اسپلیت کلاب * مکانیزم تمرین</h1>
+      </header>
+
+      <div class="days-container">
+        <button class="btn-day active">شنبه: بالاتنه</button>
+        <button class="btn-day">دوشنبه: پایین‌تنه</button>
+        <button class="btn-day">چهارشنبه: شکم و کاردیو</button>
+      </div>
+
+      <form class="exercise-form">
+        <input type="text" class="input-name" placeholder="نام حرکت (مثلاً: اسکوات)" required>
+        <input type="number" class="input-sets" placeholder="تعداد ست" min="1" required>
+        <button type="submit" class="btn-add">افزودن حرکت</button>
+      </form>
+
+      <ul class="exercise-list">
+        </ul>
+
+      <div class="timer-container">
+        <h3>تایمر استراحت</h3>
+        <div class="timer-clock">60s</div>
+        <button type="button" class="btn-timer">شروع استراحت</button>
+      </div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
